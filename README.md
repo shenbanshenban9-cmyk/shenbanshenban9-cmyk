@@ -18,9 +18,6 @@
   <img height="24" alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&amp;logo=cplusplus&amp;logoColor=white">
 </p>
 
-<br>
-
 <p align="center">
-  <img width="46%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shenbanshenban9-cmyk&amp;theme=tokyonight" alt="GitHub 公开活动统计">
-  <img width="52%" src="https://streak-stats.demolab.com/?user=shenbanshenban9-cmyk&amp;theme=tokyonight&amp;hide_border=true&amp;mode=weekly" alt="GitHub 连续贡献周数">
+  <img width="94%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shenbanshenban9-cmyk&amp;theme=nord_bright" alt="过去一年的 GitHub 贡献趋势、公开仓库数和加入时间">
 </p>
