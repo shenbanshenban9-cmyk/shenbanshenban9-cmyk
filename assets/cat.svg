@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="184" viewBox="0 0 240 184">
+<style>
+.eye{transform-origin:120px 92px;animation:blink 5s infinite}
+@keyframes blink{0%,43%,47%,100%{transform:scaleY(1)}45%{transform:scaleY(.08)}}
+.note{animation:float 2.6s ease-in-out infinite alternate}
+@keyframes float{to{transform:translateY(-7px) rotate(2deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<ellipse cx="120" cy="170" rx="96" ry="6" fill="#8891cc" opacity=".23"/>
+<g stroke="#30304c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M56 92C43 -13 197 -13 184 92" stroke-width="13" fill="none"/>
+<path d="M56 92C43 -13 197 -13 184 92" stroke="#b4a4ff" stroke-width="6" fill="none"/>
+<path fill="#fff9ee" d="M58 70Q51 39 62 20Q68 12 96 39Q120 33 144 39Q172 12 178 20Q189 39 182 70C200 107 179 135 120 135S40 107 58 70Z"/>
+<path stroke="none" fill="#ffb6bd" d="M66 57Q63 42 67 31L85 46ZM174 57Q177 42 173 31L155 46Z"/>
+<path stroke="none" fill="#8ce1cf" d="M96 41Q117 35 144 41Q136 69 124 57L119 48Q110 73 96 41Z"/>
+<g fill="#aba3fa"><rect x="42" y="69" width="22" height="43" rx="10"/><rect x="176" y="69" width="22" height="43" rx="10"/></g>
+<path d="M50 81V93M190 81V93" stroke="#eeeaff"/>
+<g fill="#ffb5b2" stroke="none"><ellipse cx="82" cy="101" rx="10" ry="5"/><ellipse cx="158" cy="101" rx="10" ry="5"/></g>
+<g class="eye" fill="#30304c" stroke="none"><ellipse cx="93" cy="89" rx="8" ry="11"/><ellipse cx="147" cy="89" rx="8" ry="11"/><g fill="white"><circle cx="91" cy="85" r="3"/><circle cx="145" cy="85" r="3"/></g></g>
+<path d="M111 96Q114 103 120 96Q126 103 129 96" fill="none" stroke-width="3"/>
+<path d="M59 163L51 119Q50 112 58 112H182Q190 112 189 119L181 163" fill="#56577e"/>
+<rect x="44" y="160" width="152" height="10" rx="5" fill="#b2b6ee"/>
+<path fill="#93efdb" stroke="none" d="M120 124Q122 135 133 137Q122 139 120 150Q118 139 107 137Q118 135 120 124"/>
+<g class="note" stroke="#8b83e4" fill="#8b83e4"><path d="M211 54V33L225 29V47" fill="none"/><ellipse cx="207" cy="54" rx="4" ry="3"/><ellipse cx="221" cy="47" rx="4" ry="3"/></g>
+<path stroke="#52cdb5" d="M26 48V62M19 55H33M208 119V129M203 124H213"/>
+</g></svg>
