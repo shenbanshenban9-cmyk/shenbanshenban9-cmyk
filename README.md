@@ -7,12 +7,15 @@
 <p align="center">「我再试一下。」</p>
 
 <p align="center">
-  <a href="https://github.com/shenbanshenban9-cmyk?tab=stars">收藏夹</a> ·
-  <a href="https://github.com/shenbanshenban9-cmyk?tab=following">正在关注</a>
+  <img src="./assets/interests.svg" width="375" alt="Games · Music · Anime · Night Owl">
 </p>
 
 <p align="center">
-  <img src="./assets/interests.svg" width="375" alt="Games · Music · Anime · Night Owl">
+  <img height="24" alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white">
+  <img height="24" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black">
+  <img height="24" alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white">
+  <img height="24" alt="Rust" src="https://img.shields.io/badge/Rust-232323?style=flat-square&amp;logo=rust&amp;logoColor=white">
+  <img height="24" alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&amp;logo=cplusplus&amp;logoColor=white">
 </p>
 
 <br>
